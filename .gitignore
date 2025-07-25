@@ -1,0 +1,26 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash log
+crash.log
+
+# Terraform plan output
+*.tfplan
+
+# .terraform directory (modules/plugins etc.)
+.terraform/
+
+# Sensitive override files
+terraform.tfvars
+terraform.tfvars.json
+
+# Backup files
+*.backup
+*.log
+
+# IDE-specific
+.vscode/
+.idea/
+.DS_Store
+*.swp
