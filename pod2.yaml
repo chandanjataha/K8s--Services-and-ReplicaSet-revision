@@ -1,0 +1,42 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nokia1
+  labels: 
+    pushpa1: rule1
+spec:
+  containers:
+  - image: ckzd/hello2:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nokia2
+  labels: 
+    pushpa1: rule1
+spec:
+  containers:
+  - image: ckzd/hello2:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nokia3
+  labels: 
+    pushpa1: rule1
+spec:
+  containers:
+  - image: ckzd/hello3:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80

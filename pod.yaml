@@ -1,0 +1,42 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello1
+  labels: 
+    pushpa: rule
+spec:
+  containers:
+  - image: ckzd/hello2:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello2
+  labels: 
+    pushpa: rule
+spec:
+  containers:
+  - image: ckzd/hello2:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80
+
+---
+
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello3
+  labels: 
+    pushpa: rule
+spec:
+  containers:
+  - image: ckzd/hello3:v1
+    name: hello1-cont
+    ports:
+    - containerPort: 80

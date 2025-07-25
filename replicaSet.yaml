@@ -1,0 +1,17 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: chandan-replica-set
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      pushpa: rule2
+  template:
+    metadata:
+      labels: 
+        pushpa: rule2
+    spec:
+      containers:
+        - name: nginx
+          image: nginx

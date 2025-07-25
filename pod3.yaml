@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: firefox
+spec:
+  containers:
+  - image: linuxserver/firefox
+    name: firefox-c
+    ports:
+    - containerPort: 3000

@@ -1,0 +1,13 @@
+apiVersion: v1 
+kind: Service
+metadata:
+  name: loadbalancer
+spec:
+  selector:
+    pushpa: rule
+  ports:
+  - port: 9000
+    targetPort: 80
+  type: LoadBalancer
+
+
